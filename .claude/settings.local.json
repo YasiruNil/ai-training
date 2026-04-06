@@ -1,0 +1,36 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(update-config)",
+      "Skill(update-config:*)",
+      "Bash(claude mcp:*)",
+      "Bash(python3 -c \"import json,sys; tools=json.load\\(sys.stdin\\)['result']['tools']; [print\\(t['name'], '-', t['description'][:80]\\) for t in tools]\")",
+      "Bash(python3 -c \"import json,sys; r=json.load\\(sys.stdin\\); print\\(json.dumps\\(r, indent=2\\)\\)\")",
+      "Bash(npx create-next-app@latest frontend --typescript --tailwind --eslint --app --no-src-dir --import-alias '@/*' --yes)",
+      "Bash(npx create-next-app@15 frontend-app --typescript --tailwind --eslint --app --no-src-dir --import-alias '@/*' --yes)",
+      "Bash(npx shadcn@latest init --defaults)",
+      "Bash(python3 -c \"import json,sys; p=json.load\\(sys.stdin\\); print\\('Next.js:', p['dependencies'].get\\('next','?'\\)\\); print\\('Tailwind:', p.get\\('devDependencies',{}\\).get\\('tailwindcss','?'\\)\\)\")",
+      "Bash(npm run:*)",
+      "Bash(ls /Users/yasirudamboragama/Documents/ai-training/docs/stories/BE-02-S*.md)",
+      "Bash(docker compose:*)",
+      "Bash(/usr/local/bin/docker --version)",
+      "Bash(/opt/homebrew/bin/docker --version)",
+      "Bash(export PATH=\"$PATH:/usr/local/bin\")",
+      "Bash(docker --version)",
+      "Read(//usr/**)",
+      "Read(//Users/yasirudamboragama/.docker/bin/**)",
+      "Bash(/Applications/Docker.app/Contents/Resources/bin/docker compose:*)",
+      "Bash(/Applications/Docker.app/Contents/Resources/bin/docker info:*)",
+      "Bash(/Applications/Docker.app/Contents/Resources/bin/docker --help)",
+      "Bash(/Applications/Docker.app/Contents/Resources/bin/docker-compose --version)",
+      "Bash(/Applications/Docker.app/Contents/Resources/bin/com.docker.cli compose:*)",
+      "Bash(/Applications/Docker.app/Contents/Resources/cli-plugins/docker-compose --version)",
+      "Bash(/Applications/Docker.app/Contents/Resources/cli-plugins/docker-compose up:*)",
+      "Bash(pg_isready)",
+      "Bash(brew services:*)",
+      "Bash(brew list:*)",
+      "Bash(redis-cli ping:*)",
+      "Bash(open -a Docker)"
+    ]
+  }
+}
